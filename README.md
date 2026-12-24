@@ -14,6 +14,7 @@ Automated exam-score cleaning, subject-level analytics, at-risk student flagging
 - **Weakest Topic Overall:** Calculus (`69.0%`)
 - **Students Needing Support (< 60%):** Hamza Tariq (ID `106`, Average `43.8`)
 - **Imputation Check:** Missing Trigonometry entries (such as Usman Siddiqui's and Bilal Ahmed's) were imputed at `75.8`, and Omar Raza's missing Geometry score was imputed at `73.4`.
+![Average Score by Mathematics Topic](subject_averages_chart.png)
 
 ## Project Files
 - `analyze_scores.py` — Data cleaning, summary metrics, CSV export, and chart script
